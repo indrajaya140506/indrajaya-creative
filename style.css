@@ -1,0 +1,92 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #000;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.card {
+    background: #ffffff;
+    color: #111827;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    width: 100%;
+    max-width: 380px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.logo {
+    width: 70px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.subtitle {
+    color: #374151;
+    letter-spacing: 2px;
+    margin: 10px 0 15px;
+    font-size: 13px;
+}
+
+.desc {
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.wa-btn {
+    background: #25D366;
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.wa-btn:hover {
+    background: #1ebe5d;
+}
+
+.wa-icon {
+    width: 22px;
+    height: 22px;
+}
+
+/* Responsive Mobile */
+@media (max-width: 480px) {
+    .card {
+        padding: 20px;
+        border-radius: 16px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    .desc {
+        font-size: 12px;
+    }
+
+    .logo {
+        width: 60px;
+    }
+}
